@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cybersecurity - CyberLab</title>
+  <link rel="stylesheet" href="cyber.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">CyberLab</div>
+    <div class="nav-buttons">
+      <button id="translateBtn">Translate</button>
+      <button class="next-btn">Next</button>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header class="hero">
+    <h1>Cybersecurity Learning Path</h1>
+    <p>Protect the digital world! Learn the basics and advanced skills of Cybersecurity with interactive lessons and practice.</p>
+  </header>
+
+  <!-- Modules Section -->
+  <section class="modules">
+    <div class="module">
+      <h2>Module 1: Introduction to Cybersecurity</h2>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/inWWhr5tnEA" 
+        title="Cybersecurity Intro" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <div class="module">
+      <h2>Module 2: Network Security</h2>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/2c8KMpSUnZ8" 
+        title="Network Security" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <div class="module">
+      <h2>Module 3: Ethical Hacking Basics</h2>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/3Kq1MIfTWCE" 
+        title="Ethical Hacking" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- Quiz Section -->
+  <section class="quiz">
+    <h2>Final Quiz - Cybersecurity</h2>
+    <form id="quizForm">
+      <div class="question">
+        <p>1. What does a firewall do?</p>
+        <label><input type="radio" name="q1" value="a"> Blocks unauthorized access</label><br>
+        <label><input type="radio" name="q1" value="b"> Stores passwords</label><br>
+        <label><input type="radio" name="q1" value="c"> Increases internet speed</label>
+      </div>
+
+      <div class="question">
+        <p>2. What is phishing?</p>
+        <label><input type="radio" name="q2" value="a"> A hacking method using fake messages</label><br>
+        <label><input type="radio" name="q2" value="b"> A network security protocol</label><br>
+        <label><input type="radio" name="q2" value="c"> A type of firewall</label>
+      </div>
+
+      <div class="question">
+        <p>3. Strong passwords should...</p>
+        <label><input type="radio" name="q3" value="a"> Be short and easy</label><br>
+        <label><input type="radio" name="q3" value="b"> Include letters, numbers, and symbols</label><br>
+        <label><input type="radio" name="q3" value="c"> Only use your name</label>
+      </div>
+
+      <div class="question">
+        <p>4. What is encryption?</p>
+        <label><input type="radio" name="q4" value="a"> Turning data into unreadable code</label><br>
+        <label><input type="radio" name="q4" value="b"> Deleting unwanted files</label><br>
+        <label><input type="radio" name="q4" value="c"> Speeding up networks</label>
+      </div>
+
+      <div class="question">
+        <p>5. Which of these is a cyber attack?</p>
+        <label><input type="radio" name="q5" value="a"> Malware</label><br>
+        <label><input type="radio" name="q5" value="b"> Email</label><br>
+        <label><input type="radio" name="q5" value="c"> Browser</label>
+      </div>
+
+      <button type="button" onclick="checkQuiz()">Submit Quiz</button>
+    </form>
+    <p id="result"></p>
+  </section>
+
+  <script src="cyber.js"></script>
+</body>
+</html>

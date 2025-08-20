@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Tools - Mothers</title>
+  <link rel="stylesheet" href="digital.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h1>CyberLab</h1>
+    <div class="nav-buttons">
+      <button id="translateBtn">Translate</button>
+      <button id="nextBtn">Next</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <h2>Welcome Mothers 🌸</h2>
+    <p>Here you will explore essential Digital Tools to make your daily tasks easier, smarter, and more fun.</p>
+  </header>
+
+  <!-- Lessons Section -->
+  <section class="lessons">
+    <h2>📚 Lessons</h2>
+    <div class="card">
+      <h3>Lesson 1: Using Google Docs</h3>
+      <iframe src="https://www.youtube.com/embed/z9i_h-WMQ68?si=BZ2VclrLiEuWWwtR" frameborder="0" allowfullscreen></iframe>
+      <p>Learn how to create, edit, and share documents online with Google Docs, making teamwork easier and faster.</p>
+    </div>
+
+    <div class="card">
+      <h3>Lesson 2: Online Shopping Safety</h3>
+      <iframe src="https://www.youtube.com/embed/2yJgwwDcgV8" frameborder="0" allowfullscreen></iframe>
+      <p>Discover how to shop online safely and protect yourself from scams and fake websites.</p>
+    </div>
+
+    <div class="card">
+      <h3>Lesson 3: Social Media Basics</h3>
+      <iframe src="https://www.youtube.com/embed/SbeGk9gToxM?si=HNqtFBFOKtAUps7A"  frameborder="0" allowfullscreen></iframe>
+      <p>Understand the basics of using Facebook, Instagram, and WhatsApp to connect with friends and family.</p>
+    </div>
+  </section>
+
+  <!-- Quiz Section -->
+  <section class="quiz">
+    <h2>📝 Quick Quiz</h2>
+    <form id="quizForm">
+      <div class="question">
+        <p>1. Which tool is best for writing online documents?</p>
+        <input type="radio" name="q1" value="a"> Facebook <br>
+        <input type="radio" name="q1" value="b"> Google Docs <br>
+        <input type="radio" name="q1" value="c"> Instagram
+      </div>
+
+      <div class="question">
+        <p>2. What should you check before shopping online?</p>
+        <input type="radio" name="q2" value="a"> The website’s security (https) <br>
+        <input type="radio" name="q2" value="b"> The colors of the page <br>
+        <input type="radio" name="q2" value="c"> Nothing
+      </div>
+
+      <div class="question">
+        <p>3. Which app is mainly for sharing pictures and stories?</p>
+        <input type="radio" name="q3" value="a"> WhatsApp <br>
+        <input type="radio" name="q3" value="b"> Instagram <br>
+        <input type="radio" name="q3" value="c"> Word
+      </div>
+
+      <div class="question">
+        <p>4. Why is it important to know digital tools?</p>
+        <input type="radio" name="q4" value="a"> To make life easier and safer online <br>
+        <input type="radio" name="q4" value="b"> To waste time <br>
+        <input type="radio" name="q4" value="c"> No reason
+      </div>
+
+      <div class="question">
+        <p>5. What does HTTPS in a website mean?</p>
+        <input type="radio" name="q5" value="a"> Safe & Secure connection <br>
+        <input type="radio" name="q5" value="b"> Website is slow <br>
+        <input type="radio" name="q5" value="c"> It’s just a name
+      </div>
+
+      <button type="submit">Submit Quiz</button>
+    </form>
+    <div id="result"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 CyberLab | Mothers Digital Tools</p>
+  </footer>
+
+  <script src="digital.js"></script>
+</body>
+</html>

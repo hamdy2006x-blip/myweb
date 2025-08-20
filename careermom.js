@@ -1,0 +1,11 @@
+function checkQuiz() {
+  let score = 0;
+  let q1 = document.querySelector('input[name="q1"]:checked');
+  let q2 = document.querySelector('input[name="q2"]:checked');
+
+  if (q1 && q1.value === "b") score++;
+  if (q2 && q2.value === "a") score++;
+
+  document.getElementById("quizResult").textContent = 
+    "You scored " + score + "/2 ✅";
+}

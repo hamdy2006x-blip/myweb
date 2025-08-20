@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Online Safety for Moms - CyberLab</title>
+  <link rel="stylesheet" href="online.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">CyberLab</div>
+    <div class="nav-buttons">
+      <button id="translateBtn">Translate</button>
+      <button class="next-btn">Next</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <h1>Online Safety for Moms</h1>
+    <p>Learn how to stay safe online, protect your children’s digital activities, and avoid online risks.</p>
+  </header>
+
+  <!-- Modules Section -->
+  <section class="modules">
+    <h2>Module 1: Safe Internet Use</h2>
+    <div class="videos">
+      <iframe src="https://www.youtube.com/embed/yrln8nyVBLU" frameborder="0" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/lawH0U3K4vQ" frameborder="0" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/3Q2KBm7t7Tc" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <h2>Module 2: Protecting Kids Online</h2>
+    <div class="videos">
+      <iframe src="https://www.youtube.com/embed/bR7mXk0bH3E" frameborder="0" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/lV1U2fWqVHs" frameborder="0" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/kh5PNb3Io3Y" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- Quiz Section -->
+  <section class="quiz">
+    <h2>Quick Quiz</h2>
+    <form id="quizForm">
+      <p>1. What should you do if you receive a suspicious link?</p>
+      <label><input type="radio" name="q1" value="a"> Click it immediately</label><br>
+      <label><input type="radio" name="q1" value="b"> Ignore or delete it</label><br>
+      <label><input type="radio" name="q1" value="c"> Share it with friends</label>
+
+      <p>2. Why is it important to set parental controls?</p>
+      <label><input type="radio" name="q2" value="a"> To block ads only</label><br>
+      <label><input type="radio" name="q2" value="b"> To monitor and protect kids online</label><br>
+      <label><input type="radio" name="q2" value="c"> To make internet slower</label>
+
+      <button type="submit">Submit Quiz</button>
+    </form>
+    <p id="quizResult"></p>
+  </section>
+
+  <script src="online.js"></script>
+</body>
+</html>
